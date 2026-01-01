@@ -17,11 +17,10 @@ This repository contains a simple RESTful API for managing video resources using
 
 ## 🛠️ Tech Stack
 
-- **Python**
-- **Flask**
-- **Flask-RESTful**
-- **Flask-SQLAlchemy**
-- **SQLite**
+- **Language:** Python
+- **Framework:** Flask
+- **Database:** SQLite
+- **ORM:** Flask-SQLAlchemy
 
 ---
 
